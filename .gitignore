@@ -9,3 +9,6 @@ captures/
 .externalNativeBuild/
 .cxx/
 xcuserdata/
+
+# Evidence from .claude/skills/verify-herd runs
+.verify-herd/
